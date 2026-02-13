@@ -1,7 +1,11 @@
 const scroll = new LocomotiveScroll({
     el: document.querySelector('[data-scroll-container]'),
     smooth: true,
-    lerp: 0.1
+    lerp: 0.1,
+    multiplier: 1,
+    firefoxMultiplier: 2,
+    touchMultiplier: 2,
+    smoothMobile: false // Desactivar smooth en mobile para evitar el rebote horizontal
 });
 
 // Cursor instantáneo
@@ -39,33 +43,33 @@ document.querySelectorAll('.nav-links a').forEach(link => {
 // Animación de Carga + Entrada de Hero
 window.addEventListener('load', () => {
     const tl = gsap.timeline();
-    
+
     // 1. Desaparece el texto del loader
     tl.to('.loader-text', {
         duration: 1,
         opacity: 0,
         y: -20
     })
-    // 2. Sube el telón del loader
-    .to('.loader', {
-        duration: 0.8,
-        height: 0,
-        ease: "expo.inOut"
-    })
-    // 3. ENTRADA DEL HERO (Desde los costados)
-    // El texto viene de la izquierda
-    .from('.animate-left', {
-        x: -150,
-        opacity: 0,
-        duration: 1.2,
-        ease: "power4.out",
-        stagger: 0.2
-    }, "-=0.2") // Empieza un poquito antes de que termine el loader
-    // La foto viene de la derecha
-    .from('.animate-right', {
-        x: 150,
-        opacity: 0,
-        duration: 1.2,
-        ease: "power4.out"
-    }, "-=1"); // Se solapa con la entrada del texto para que sea fluido
+        // 2. Sube el telón del loader
+        .to('.loader', {
+            duration: 0.8,
+            height: 0,
+            ease: "expo.inOut"
+        })
+        // 3. ENTRADA DEL HERO (Desde los costados)
+        // El texto viene de la izquierda
+        .from('.animate-left', {
+            x: -150,
+            opacity: 0,
+            duration: 1.2,
+            ease: "power4.out",
+            stagger: 0.2
+        }, "-=0.2") // Empieza un poquito antes de que termine el loader
+        // La foto viene de la derecha
+        .from('.animate-right', {
+            x: 150,
+            opacity: 0,
+            duration: 1.2,
+            ease: "power4.out"
+        }, "-=1"); // Se solapa con la entrada del texto para que sea fluido
 });
