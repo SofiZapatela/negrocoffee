@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEGRO | Coffee Architecture</title>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Space+Mono&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
+</head>
+
+<body>
+
+    <div class="loader">
+        <div class="loader-text">NEGRO.<span>SYS</span></div>
+    </div>
+
+    <div class="cursor"></div>
+
+    <div data-scroll-container>
+        <div class="floating-info">ESTABLISHED // 2026 // MAR DEL PLATA</div>
+
+        <nav>
+            <a href="#" class="logo">NEGRO.</a>
+            <ul class="nav-links">
+                <li><a href="#beans">The Beans</a></li>
+                <li><a href="#ritual">The Ritual</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+
+        <section class="hero" data-scroll-section>
+            <div class="hero-wrapper">
+                <div class="hero-text-side">
+                    <h1 class="animate-left">Pure <span>Black</span> Room.</h1>
+                    <p class="tagline animate-left">[ EXPERIENCIA RADICAL DE CAFÉ ]</p>
+                </div>
+                <div class="hero-image-side animate-right">
+                    <div class="hero-image"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="beans-section" id="beans" data-scroll-section>
+            <span class="section-tag">/ 01 ORIGINS</span>
+            <div class="beans-grid">
+                <div class="bean-card" data-scroll data-scroll-speed="1">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=600" alt="Ethiopia">
+                    <h3>ETHIOPIA YIRGACHEFFE</h3>
+                    <p>Notas cítricas y florales.</p>
+                </div>
+                <div class="bean-card" data-scroll data-scroll-speed="1.5">
+                    <img src="https://images.unsplash.com/photo-1524350876685-274059332603?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Colombia">
+                    <h3>COLOMBIA GEISHA</h3>
+                    <p>Cuerpo sedoso y jazmín.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="ritual-section" id="ritual" data-scroll-section>
+            <div class="marquee">
+                <div class="marquee-inner">
+                    <h2>
+                        94°C EXTRACTION — 18.5G DOSE — 30S POUR — 94°C EXTRACTION — 18.5G DOSE — 30S POUR —
+                        94°C EXTRACTION — 18.5G DOSE — 30S POUR — 94°C EXTRACTION — 18.5G DOSE — 30S POUR —
+                    </h2>
+                </div>
+            </div>
+            <div class="ritual-content">
+                <div class="ritual-box" data-scroll data-scroll-speed="2">
+                    <span class="section-tag">/ 02 THE RITUAL</span>
+                    <p>No servimos café, calibramos materia prima. Cada extracción es un proceso termodinámico preciso
+                        donde el agua y el grano alcanzan su punto máximo de tensión sensorial.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section" id="menu" data-scroll-section>
+            <span class="section-tag">/ 03 SELECT MENU</span>
+            <div class="menu-layout">
+                <div class="menu-big-text">
+                    CURAMOS CADA GRANO COMO UNA PIEZA DE ARQUITECTURA.
+                </div>
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <h3>ESPRESSO DOUBLE</h3><span class="price">$5.000</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>COLD BREW 12H</h3><span class="price">$6.000</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>OAT FLAT WHITE</h3><span class="price">$4.500</span>
+                    </div>
+                    <div class="menu-item">
+                        <h3>TONIC COFFEE</h3><span class="price">$6.000</span>
+                    </div>
+                    <div class="menu-item" style="border: none;">
+                        <a href="menu.html" style="text-decoration: none; color: var(--accent); font-weight: 700;">VER
+                            MENÚ COMPLETO →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer" data-scroll-section>
+            <div class="footer-content">
+                <h2 data-scroll data-scroll-speed="2">STAY DARK.</h2>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="animations.js"></script>
+</body>
+
+</html>
